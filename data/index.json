@@ -1,5 +1,16 @@
 [
   {
+    "numero": 6,
+    "semaine_iso": "2026-S48",
+    "date_publication": "2026-11-30",
+    "url": "https://nogues.app/robotique/2026-S48/",
+    "essentiel": [
+      "La vision en relief d'Inbolt tourne directement sur les robots Universal Robots Gen 7, ce qui dispense d'un ordinateur séparé.",
+      "Volvo Cars entraîne des humanoïdes à placer des pièces dans son usine de Gand et vise une mise en production à la mi-2027.",
+      "Pour les fêtes, Fnac Darty complète sa flotte de robots à Massy par 25 machines louées, selon Exotec."
+    ]
+  },
+  {
     "numero": 5,
     "semaine_iso": "2026-S47",
     "date_publication": "2026-11-24",
