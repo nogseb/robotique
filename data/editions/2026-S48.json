@@ -7,7 +7,7 @@
   },
   "date_publication": "2026-11-30",
   "essentiel": [
-    "La vision en relief d'Inbolt tourne directement sur les robots Universal Robots Gen 7, ce qui dispense d'un ordinateur séparé.",
+    "Pilotés par des modèles de langage, des humanoïdes simulés se déplacent sans peine mais échouent encore à saisir la plupart des objets.",
     "Volvo Cars entraîne des humanoïdes à placer des pièces dans son usine de Gand et vise une mise en production à la mi-2027.",
     "Pour les fêtes, Fnac Darty complète sa flotte de robots à Massy par 25 machines louées, selon Exotec."
   ],
@@ -102,28 +102,29 @@
       ]
     },
     {
-      "id": "2026-S48-04",
+      "id": "2026-S48-07",
       "rubrique": "ia",
       "rubrique_secondaire": null,
-      "repere": "SWEEP-Bench",
-      "titre": "Un test en simulation mesure l'effet de la vitesse d'un tapis roulant",
-      "fait": "SWEEP-Bench compare les gestes de robots virtuels sur des objets convoyés. La même scène est répétée à différentes vitesses.",
-      "portee": "Sur plusieurs modèles testés, la réussite baisse quand le tapis s'éloigne des vitesses intermédiaires.",
-      "type": "recherche",
+      "repere": "AA-Robotics-Sim",
+      "titre": "Des modèles de langage pilotent un humanoïde simulé, sans savoir encore saisir",
+      "fait": "Artificial Analysis confie un Unitree G1 virtuel à des modèles d'IA généralistes. Le meilleur, GPT-6.2 Astra, obtient 71 sur 100 sur dix tâches.",
+      "portee": "Tous se déplacent sans faute, mais aucun ne remplit le lave-vaisselle : saisir un objet reste le point faible, 40 sur 100 au mieux.",
+      "type": "etude",
       "maturite": "recherche",
       "zone": "monde",
       "horizon": "1-3-ans",
       "acteurs": [
-        "Hiroaki Honda et coauteurs"
+        "Artificial Analysis",
+        "Unitree"
       ],
       "chiffres_selon_entreprise": false,
-      "date_evenement": "2026-11-23",
+      "date_evenement": "2026-11-25",
       "sources": [
         {
-          "titre": "SWEEP-Bench: Do Embodied Policies Act on the Speed They See?",
-          "editeur": "Hiroaki Honda et coauteurs (arXiv)",
-          "url": "https://arxiv.org/abs/2611.30637",
-          "date": "2026-11-23",
+          "titre": "Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1",
+          "editeur": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/aa-robotics-sim",
+          "date": "2026-11-25",
           "fiabilite": "primaire"
         }
       ]
@@ -157,43 +158,82 @@
       ]
     },
     {
-      "id": "2026-S48-06",
+      "id": "2026-S48-08",
       "rubrique": "usages",
-      "rubrique_secondaire": "materiel",
-      "repere": "coprod",
-      "titre": "La suisse coprod lève des fonds pour des composants compatibles",
-      "fait": "Selon coprod, la levée atteint 6 millions de dollars. Elle doit financer un atelier de prototypage à Lausanne.",
-      "portee": "La société veut vendre des composants conçus pour fonctionner ensemble et cherche des partenaires pour valider les prototypes.",
+      "rubrique_secondaire": "ia",
+      "repere": "Embo",
+      "titre": "La start-up Embo lève 110 M USD pour bâtir un « cerveau » de robots humanoïdes",
+      "fait": "Selon Embo, ce tour d'amorçage est mené par Andreessen Horowitz, avec Khosla Ventures, DST Global et NVIDIA. La valorisation n'est pas communiquée.",
+      "portee": "Son modèle apprend d'abord sur des vidéos du web, puis sur des robots. Embo ne donne aucun calendrier de déploiement commercial.",
       "type": "financement",
-      "maturite": "commercialise",
-      "zone": "europe",
-      "horizon": "moins-1-an",
+      "maturite": "recherche",
+      "zone": "etats-unis",
+      "horizon": "1-3-ans",
       "acteurs": [
-        "coprod"
+        "Embo",
+        "Andreessen Horowitz",
+        "Khosla Ventures",
+        "NVIDIA"
       ],
       "chiffres_selon_entreprise": true,
       "date_evenement": "2026-11-23",
       "sources": [
         {
-          "titre": "coprod raises $6M to make robot hardware as easy to build as software.",
-          "editeur": "coprod",
-          "url": "https://coprod.co/blog/pre-seed-round",
-          "date": "2026-11-23",
-          "fiabilite": "primaire"
+          "titre": "Embo emerges from stealth with $110M a16z-led seed",
+          "editeur": "Let's Data Science",
+          "url": "https://letsdatascience.com/news/embo-emerges-from-stealth-with-110m-a16z-led-seed-e1730c1f",
+          "date": "2026-11-28",
+          "fiabilite": "presse"
+        },
+        {
+          "titre": "Startup emerges from stealth to build robot brains",
+          "editeur": "TechTarget",
+          "url": "https://www.techtarget.com/news/startup-emerges-from-stealth-to-build-robot-brains/876101/",
+          "date": "2026-12-02",
+          "fiabilite": "presse"
+        }
+      ]
+    },
+    {
+      "id": "2026-S48-09",
+      "rubrique": "usages",
+      "rubrique_secondaire": null,
+      "repere": "Korben",
+      "titre": "Korben lève 10,2 M€ pour coordonner des robots de service de toutes marques",
+      "fait": "Son logiciel fait dialoguer des robots de nettoyage, de livraison ou d'accueil de marques différentes. Bpifrance apporte 2 M€, Tiresias Angels l'essentiel.",
+      "portee": "Selon Korben, l'entreprise est déjà rentable et va recruter 70 personnes. Valorisation annoncée : 36,2 M€.",
+      "type": "financement",
+      "maturite": "commercialise",
+      "zone": "france",
+      "horizon": "moins-1-an",
+      "acteurs": [
+        "Korben",
+        "Tiresias Angels",
+        "Bpifrance"
+      ],
+      "chiffres_selon_entreprise": true,
+      "date_evenement": "2026-11-26",
+      "sources": [
+        {
+          "titre": "Korben lève 10 millions d’euros pour devenir le «cerveau» européen de la robotique",
+          "editeur": "Maddyness",
+          "url": "https://www.maddyness.com/2026/11/26/korben-leve-10-millions-deuros-pour-devenir-le-cerveau-europeen-de-la-robotique/",
+          "date": "2026-11-26",
+          "fiabilite": "presse"
         }
       ]
     }
   ],
   "chiffre": {
-    "valeur": "80",
-    "libelle": "tâches simulées sur tapis roulant",
-    "contexte": "Dans leur étude déposée le 23 novembre, les auteurs de SWEEP-Bench comparent chaque tâche avec des objets immobiles puis en mouvement à différentes vitesses. Ils mesurent ainsi la capacité à adapter le geste à la cadence.",
+    "valeur": "1 à 3 %",
+    "libelle": "du temps d'un essai pendant lequel l'humanoïde simulé bouge vraiment, quand un modèle de langage le pilote",
+    "contexte": "Selon Artificial Analysis, qui publie ce test le 25 novembre. Le reste du temps, le modèle examine les images de la caméra, raisonne et écrit le programme du geste suivant.",
     "sources": [
       {
-        "titre": "SWEEP-Bench: Do Embodied Policies Act on the Speed They See?",
-        "editeur": "Hiroaki Honda et coauteurs (arXiv)",
-        "url": "https://arxiv.org/abs/2611.30637",
-        "date": "2026-11-23",
+        "titre": "Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1",
+        "editeur": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/articles/aa-robotics-sim",
+        "date": "2026-11-25",
         "fiabilite": "primaire"
       }
     ]
@@ -254,5 +294,10 @@
     "definition": "Le robot apprend un geste à partir d’exemples où la tâche est exécutée. À Gand, Volvo utilise cette méthode pour lui apprendre à placer des pièces dans des supports.",
     "signal_lie": "2026-S48-05"
   },
-  "errata": []
+  "errata": [
+    {
+      "date": "2026-12-07",
+      "correction": "Édition consolidée avec une seconde veille. Ajoutés : le test AA-Robotics-Sim d'Artificial Analysis, la levée d'Embo et celle de la start-up française Korben. Retirés : l'étude SWEEP-Bench, prépublication non relue, et la levée de coprod, dont les composants sont encore au stade du prototype. Le chiffre de la semaine et la première phrase de l'essentiel ont été remplacés."
+    }
+  ]
 }
