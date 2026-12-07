@@ -10,7 +10,7 @@ Une erreur de validation (champ manquant, maturité inconnue, signal hors pério
 
 ```
 data/
-  editions/AAAA-Sss.json   une édition par semaine ISO couverte (source de vérité)
+  editions/AAAA-Sss.json   une édition par semaine ISO de publication (source de vérité)
   rapports/AAAA-Sss.md     rapport d'étonnement facultatif sur une édition (en-tête --- clé: valeur ---, puis Markdown simple)
   index.json               régénéré par build.py --update-data
   historique.json          régénéré : URL des sources des 8 dernières éditions (dédoublonnage)
@@ -76,7 +76,7 @@ Sans ces secrets, le workflow valide et génère le site mais n'envoie rien. Une
 Corriger le signal dans le fichier de l'édition et ajouter une entrée dans `errata`, affichée en bas de l'édition :
 
 ```json
-{ "date": "2026-10-19", "signal_id": "2026-S42-05", "correction": "Texte de la correction." }
+{ "date": "2026-10-19", "signal_id": "2026-S43-05", "correction": "Texte de la correction." }
 ```
 
 Les erreurs peuvent être signalées par [ticket](https://github.com/nogseb/robotique/issues).

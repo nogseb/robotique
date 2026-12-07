@@ -1,127 +1,157 @@
 {
-  "numero": 5,
+  "numero": 4,
   "semaine_iso": "2026-S47",
-  "periode": {
-    "debut": "2026-11-16",
-    "fin": "2026-11-22"
-  },
-  "date_publication": "2026-11-24",
+  "periode": { "debut": "2026-11-09", "fin": "2026-11-15" },
+  "date_publication": "2026-11-16",
   "essentiel": [
-    "La start-up parisienne Genesis AI lève 500 millions de dollars pour son robot Eno, dont 30 à 40 exemplaires sont en essai.",
-    "En Chine, des humanoïdes trient des colis dans 11 centres de China Post, au rythme d'un employé expérimenté selon leur fabricant.",
-    "Google ouvre aux développeurs Gemini 4 Hydrogen, un modèle qui planifie une tâche et écrit le programme qui pilote le bras."
+    "L'allemand Agile Robots lève 500 millions de dollars, menés par SoftBank, pour produire davantage et s'implanter aux États-Unis.",
+    "La Chine bloque le rachat d'ABB Robotics par SoftBank, prévu pour 5,4 milliards de dollars : la géopolitique pèse sur la robotique.",
+    "L'humanoïde Apollo affiche 96 % de réussite chez Mercedes-Benz selon Google ; GXO en envisage jusqu'à 1 000, sans commande ferme."
   ],
   "signaux": [
     {
-      "id": "2026-S47-02",
+      "id": "2026-S47-01",
       "rubrique": "materiel",
-      "rubrique_secondaire": "usages",
-      "repere": "MMI NanoWrist",
-      "titre": "L'italien MMI lance en Europe des ciseaux robotisés pour la microchirurgie",
-      "fait": "Montés sur le robot Symani, que guide un chirurgien, ces ciseaux articulés coupent les tissus et les coagulent pour limiter les saignements.",
-      "portee": "Marqués CE en octobre, ils ont déjà servi en Espagne et en Allemagne. Ils attendent encore leur autorisation aux États-Unis.",
+      "rubrique_secondaire": null,
+      "repere": "Naïo Sanka",
+      "titre": "Le toulousain Naïo dévoile Sanka, un robot électrique pour vignes et vergers",
+      "fait": "Ce robot à chenilles de 2,2 tonnes, conçu avec Michelin, porte les outils agricoles classiques et grimpe des pentes de 30 %, de jour comme de nuit.",
+      "portee": "Prix annoncé : moins de 135 000 euros. Sanka entre en préparation de série ; premières livraisons au second semestre 2027.",
       "type": "produit",
-      "maturite": "commercialise",
-      "zone": "europe",
-      "horizon": "moins-1-an",
-      "acteurs": [
-        "Medical Microinstruments (MMI)",
-        "Hôpital de Bellvitge",
-        "Université RWTH Aachen"
-      ],
-      "chiffres_selon_entreprise": false,
-      "date_evenement": "2026-11-20",
+      "maturite": "demo",
+      "zone": "france",
+      "horizon": "1-3-ans",
+      "acteurs": ["Naïo Technologies", "Michelin"],
+      "chiffres_selon_entreprise": true,
+      "date_evenement": "2026-11-09",
       "sources": [
         {
-          "titre": "MMI élargit les capacités énergétiques du système chirurgical Symani® avec le lancement des ciseaux monopolaires NanoWrist®",
-          "editeur": "MMI (communiqué via GlobeNewswire)",
-          "url": "https://www.globenewswire.com/news-release/2026/11/20/3407754/0/fr/mmi-%C3%A9largit-les-capacit%C3%A9s-%C3%A9nerg%C3%A9tiques-du-syst%C3%A8me-chirurgical-symani-avec-le-lancement-des-ciseaux-monopolaires-nanowrist.html",
-          "date": "2026-11-20",
-          "fiabilite": "primaire"
+          "titre": "Naïo Technologies dévoile un nouveau robot électrique avec relevage et prise de force, pour vignes et vergers",
+          "editeur": "Réussir",
+          "url": "https://www.reussir.fr/articles/naio-un-robot-electrique-taille-pour-les-pentes",
+          "date": "2026-11-09",
+          "fiabilite": "presse"
         }
       ]
     },
     {
-      "id": "2026-S47-07",
+      "id": "2026-S47-02",
       "rubrique": "materiel",
       "rubrique_secondaire": null,
-      "repere": "Micro-robot du MIT",
-      "titre": "Plus léger qu'un trombone, un robot volant du MIT embarque ses capteurs",
-      "fait": "Ce robot à ailes battantes calcule seul sa position grâce à 244 mg d'électronique. Il tient en vol stationnaire et s'est posé sur un tournesol.",
-      "portee": "Il reste relié à un câble d'alimentation et guidé par un opérateur. Usages visés : polliniser des cultures ou inspecter des machines.",
-      "type": "recherche",
-      "maturite": "recherche",
-      "zone": "etats-unis",
-      "horizon": "plus-3-ans",
-      "acteurs": [
-        "MIT",
-        "Université Cornell"
-      ],
+      "repere": "Melexis MLX90901",
+      "titre": "Le belge Melexis lance un doigt tactile pour les mains de robots humanoïdes",
+      "fait": "Ce module mesure la force avec laquelle un objet appuie sur le bout du doigt, et dans quel sens il glisse : de quoi saisir sans écraser ni lâcher.",
+      "portee": "Seul un kit d'évaluation est disponible, pour les fabricants de mains et de robots. Ni client nommé, ni date de production en série.",
+      "type": "produit",
+      "maturite": "commercialise",
+      "zone": "europe",
+      "horizon": "1-3-ans",
+      "acteurs": ["Melexis"],
       "chiffres_selon_entreprise": false,
-      "date_evenement": "2026-11-18",
+      "date_evenement": "2026-11-12",
       "sources": [
         {
-          "titre": "This featherweight, flying robot carries its own sensors and computers",
-          "editeur": "MIT News",
-          "url": "https://news.mit.edu/2026/featherweight-flying-robot-carries-its-own-sensors-and-computers-1118",
-          "date": "2026-11-18",
+          "titre": "Melexis Gives Humanoid Robots Sense of Touch with Its First Tactile Fingertip Module",
+          "editeur": "Robotics Tomorrow (communiqué de Melexis)",
+          "url": "https://www.roboticstomorrow.com/news/2026/11/12/melexis-gives-humanoid-robots-sense-of-touch-with-its-first-tactile-fingertip-module/27374",
+          "date": "2026-11-12",
+          "fiabilite": "presse"
+        }
+      ]
+    },
+    {
+      "id": "2026-S47-03",
+      "rubrique": "ia",
+      "rubrique_secondaire": null,
+      "repere": "NVIDIA GR00T 2",
+      "titre": "NVIDIA présente GR00T 2, un modèle ouvert qui forme les robots par l'exemple",
+      "fait": "Entraîné sur des données de robots et 100 000 heures de vidéos humaines filmées à la première personne, il aide les robots à enchaîner des gestes.",
+      "portee": "Foxconn et Siemens le testent. Selon NVIDIA, il réussit 71 % de 50 tâches avec une démonstration, 95 % avec cinq, sans contrôle externe.",
+      "type": "open-source",
+      "maturite": "pilote",
+      "zone": "etats-unis",
+      "horizon": "moins-1-an",
+      "acteurs": ["NVIDIA", "Foxconn", "Siemens"],
+      "chiffres_selon_entreprise": true,
+      "date_evenement": "2026-11-09",
+      "sources": [
+        {
+          "titre": "Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation",
+          "editeur": "NVIDIA",
+          "url": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/",
+          "date": "2026-11-09",
           "fiabilite": "primaire"
+        },
+        {
+          "titre": "NVIDIA Unveils GR00T 2 and Isaac Lab 3.0 at CoRL",
+          "editeur": "Let's Data Science",
+          "url": "https://letsdatascience.com/news/nvidia-unveils-gr00t-2-and-isaac-lab-30-at-corl-867274ea",
+          "date": "2026-11-09",
+          "fiabilite": "presse"
         }
       ]
     },
     {
       "id": "2026-S47-04",
       "rubrique": "ia",
-      "rubrique_secondaire": null,
-      "repere": "PhysVAM",
-      "titre": "PhysVAM aide un bras robotisé à saisir des objets en mouvement",
-      "fait": "Plutôt que d'imaginer les images à venir, ce modèle estime quel geste fera le plus avancer la tâche, pour attraper un objet qui glisse, tourne ou roule.",
-      "portee": "Sur un vrai bras, 64 % de réussite contre 37 % pour la meilleure méthode comparée, selon les auteurs. L'étude n'est pas encore relue.",
-      "type": "recherche",
-      "maturite": "recherche",
-      "zone": "monde",
+      "rubrique_secondaire": "usages",
+      "repere": "Gemini Robotics 2.5",
+      "titre": "L'IA de Google guide un humanoïde sur des lignes de montage Mercedes-Benz",
+      "fait": "En Allemagne et en Hongrie, le robot Apollo 2 d'Apptronik a pris des pièces en vrac pour les ranger dans des plateaux, dans l'ordre du montage.",
+      "portee": "96 % de réussite selon Google, sans nombre d'essais ni durée : une preuve de concept. Le modèle est réservé aux partenaires de Google.",
+      "type": "produit",
+      "maturite": "pilote",
+      "zone": "europe",
       "horizon": "1-3-ans",
-      "acteurs": [
-        "Université polytechnique de Hong Kong",
-        "Tencent",
-        "Université de Cambridge"
-      ],
-      "chiffres_selon_entreprise": false,
-      "date_evenement": "2026-11-19",
+      "acteurs": ["Google DeepMind", "Apptronik", "Mercedes-Benz"],
+      "chiffres_selon_entreprise": true,
+      "date_evenement": "2026-11-10",
       "sources": [
         {
-          "titre": "PhysVAM: Physics-oriented Future Value Action Model for Dynamic Object Manipulation",
-          "editeur": "Auteurs de l'étude (arXiv)",
-          "url": "https://arxiv.org/abs/2611.26105",
-          "date": "2026-11-19",
+          "titre": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+          "editeur": "Google DeepMind",
+          "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+          "date": "2026-11-10",
           "fiabilite": "primaire"
+        },
+        {
+          "titre": "Google’s Gemini Robotics 2.5 scores 96% in factory trial after tackling 200 tasks",
+          "editeur": "Interesting Engineering",
+          "url": "https://interestingengineering.com/ai-robotics/google-gemini-robotics-2-5-humanoid-factory-trial",
+          "date": "2026-11-10",
+          "fiabilite": "presse"
         }
       ]
     },
     {
-      "id": "2026-S47-08",
-      "rubrique": "ia",
+      "id": "2026-S47-05",
+      "rubrique": "usages",
       "rubrique_secondaire": null,
-      "repere": "Gemini 4 Hydrogen",
-      "titre": "Google ouvre Gemini 4 Hydrogen, un modèle d'IA rapide pour piloter des robots",
-      "fait": "À partir d'une consigne et d'une image de caméra, le modèle planifie la tâche, écrit le programme qui commande le bras et le corrige jusqu'au résultat.",
-      "portee": "Ouvert aux développeurs via l'API Gemini. Au test Artificial Analysis Robotics, il égale le haut de gamme de Google, pour moins cher.",
-      "type": "produit",
+      "repere": "Agile Robots",
+      "titre": "L'allemand Agile Robots lève 500 M USD, menés par SoftBank",
+      "fait": "Issue du centre aérospatial allemand, l'entreprise munichoise fabrique bras, mains, robots mobiles et humanoïdes. NVIDIA et Hitachi participent.",
+      "portee": "Valorisée 8,5 Md USD, elle revendique 20 000 installations chez des industriels. L'argent ira à la production et à l'essor aux États-Unis.",
+      "type": "financement",
       "maturite": "commercialise",
-      "zone": "etats-unis",
+      "zone": "europe",
       "horizon": "moins-1-an",
-      "acteurs": [
-        "Google"
-      ],
+      "acteurs": ["Agile Robots", "SoftBank", "NVIDIA", "Hitachi"],
       "chiffres_selon_entreprise": true,
-      "date_evenement": "2026-11-17",
+      "date_evenement": "2026-11-12",
       "sources": [
         {
-          "titre": "Gemini 4 Hydrogen: a faster model for general purpose robotics",
-          "editeur": "Google for Developers",
-          "url": "https://developers.googleblog.com/gemini-hydrogen-for-robotics/",
-          "date": "2026-11-17",
-          "fiabilite": "primaire"
+          "titre": "Agile Robots raises $500M funding led by SoftBank at $8.5B valuation",
+          "editeur": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/11/12/agile-robots-raises-500m-funding-led-by-softbank-at-8-5b-valuation/",
+          "date": "2026-11-12",
+          "fiabilite": "presse"
+        },
+        {
+          "titre": "SoftBank and Nvidia back Munich's Agile Robots at an $8.5B valuation in a $500M Series F",
+          "editeur": "Dealroom",
+          "url": "https://dealroom.co/news/172046-agile-robots-lands-450-million-at-8-5b-valuation-to-crack-the-us/",
+          "date": "2026-11-12",
+          "fiabilite": "presse"
         }
       ]
     },
@@ -129,140 +159,96 @@
       "id": "2026-S47-06",
       "rubrique": "usages",
       "rubrique_secondaire": null,
-      "repere": "Genesis AI",
-      "titre": "La start-up parisienne Genesis AI lève 500 M USD pour son robot Eno",
-      "fait": "Valorisée 3,5 Md USD, elle entraîne Eno, un robot à deux bras sur roues, avec les gestes de plus de 100 travailleurs équipés de gants à capteurs.",
-      "portee": "30 à 40 robots ont été construits, en essai chez quelques clients dont LG CNS. Un déploiement plus large est prévu en 2027.",
-      "type": "financement",
-      "maturite": "pilote",
-      "zone": "france",
-      "horizon": "1-3-ans",
-      "acteurs": [
-        "Genesis AI",
-        "Khosla Ventures",
-        "Premji Invest",
-        "Eclipse",
-        "Bpifrance",
-        "NVIDIA"
-      ],
-      "chiffres_selon_entreprise": true,
-      "date_evenement": "2026-11-17",
+      "repere": "ABB Robotics et SoftBank",
+      "rattrapage": true,
+      "titre": "La Chine bloque le rachat d'ABB Robotics par SoftBank, prévu pour 5,4 Md USD",
+      "fait": "Le service chinois de contrôle des investissements étrangers a interdit l'opération, annoncée en octobre 2025. Aucune raison officielle n'est donnée.",
+      "portee": "La Chine reçoit environ la moitié des robots industriels livrés par ABB Robotics : sans elle, l'accord perd une grande part de sa valeur.",
+      "type": "reglementation",
+      "maturite": "commercialise",
+      "zone": "chine",
+      "horizon": "moins-1-an",
+      "acteurs": ["ABB", "SoftBank"],
+      "chiffres_selon_entreprise": false,
+      "date_evenement": "2026-11-05",
       "sources": [
         {
-          "titre": "Genesis AI lève 500 millions de dollars pour mettre ses robots Eno à l'usine",
-          "editeur": "ActuIA",
-          "url": "https://www.actuia.com/actualite/genesis-ai-leve-500-millions-de-dollars-pour-mettre-ses-robots-eno-a-lusine/",
-          "date": "2026-11-17",
+          "titre": "SoftBank’s proposed $5.4B acquisition of ABB Robotics blocked by China",
+          "editeur": "Robotics 24/7",
+          "url": "https://www.robotics247.com/article/softbanks-proposed-5.4b-acquisition-of-abb-robotics-blocked-by-china",
+          "date": "2026-11-05",
           "fiabilite": "presse"
         },
         {
-          "titre": "Genesis AI raises $500m at a $3.5bn valuation to put Eno robots to work",
-          "editeur": "The Next Web",
-          "url": "https://thenextweb.com/news/genesis-ai-500m-series-a-3-5bn-valuation-eno-robot",
-          "date": "2026-11-17",
+          "titre": "China's block of SoftBank's ABB purchase raises supply-chain concerns",
+          "editeur": "AI Business",
+          "url": "https://aibusiness.com/automation/china-s-block-of-softbank-s-abb-purchase",
+          "date": "2026-11-10",
           "fiabilite": "presse"
         }
       ]
     },
     {
-      "id": "2026-S47-09",
+      "id": "2026-S47-07",
       "rubrique": "usages",
       "rubrique_secondaire": null,
-      "repere": "ROBOTERA et China Post",
-      "titre": "En Chine, des robots humanoïdes trient des colis dans 11 centres postaux",
-      "fait": "Les humanoïdes de ROBOTERA chargent les colis sur les lignes de tri de China Post dans huit villes du Guangdong, après un essai lancé en mars à Canton.",
-      "portee": "Plus de 1 500 colis par heure, comme un employé expérimenté, selon ROBOTERA. Ni le nombre de robots ni l'avis de China Post ne sont publiés.",
-      "type": "deploiement",
-      "maturite": "deploye",
-      "zone": "chine",
-      "horizon": "moins-1-an",
-      "acteurs": [
-        "ROBOTERA",
-        "China Post"
-      ],
+      "repere": "GXO et Apptronik",
+      "titre": "Le logisticien GXO envisage jusqu'à 1 000 humanoïdes Apollo en quatre ans",
+      "fait": "GXO signe une lettre d'intention avec Apptronik. Des essais en entrepôt valident la sécurité dès 2027, avant un premier déploiement nord-américain.",
+      "portee": "Pas une commande : le volume dépend de résultats et d'objectifs de performance et de sécurité. Les robots seraient loués, pas achetés.",
+      "type": "partenariat",
+      "maturite": "pilote",
+      "zone": "etats-unis",
+      "horizon": "1-3-ans",
+      "acteurs": ["GXO Logistics", "Apptronik"],
       "chiffres_selon_entreprise": true,
-      "date_evenement": "2026-11-17",
+      "date_evenement": "2026-11-12",
       "sources": [
         {
-          "titre": "ROBOTERA Expands Humanoid Robot Deployment Across China Post's Guangdong Network, Reaching Eight Cities Province-Wide",
-          "editeur": "ROBOTERA (communiqué repris par Macau Business)",
-          "url": "https://macaubusiness.com/robotera-expands-humanoid-robot-deployment-across-china-posts-guangdong-network-reaching-eight-cities-province-wide/",
-          "date": "2026-11-17",
-          "fiabilite": "primaire"
-        }
-      ]
-    },
-    {
-      "id": "2026-S47-10",
-      "rubrique": "usages",
-      "rubrique_secondaire": null,
-      "repere": "Rockwell et AGILOX",
-      "titre": "L'américain Rockwell rachète AGILOX, fabricant autrichien de chariots autonomes",
-      "fait": "AGILOX, plus de 250 salariés, a déployé plus de 2 500 robots mobiles, surtout des chariots élévateurs sans conducteur. Le prix n'est pas communiqué.",
-      "portee": "L'achat doit plus que doubler l'activité de robots mobiles de Rockwell. Clôture attendue début 2027, sous réserve d'autorisations.",
-      "type": "financement",
-      "maturite": "commercialise",
-      "zone": "europe",
-      "horizon": "moins-1-an",
-      "acteurs": [
-        "Rockwell Automation",
-        "AGILOX"
-      ],
-      "chiffres_selon_entreprise": true,
-      "date_evenement": "2026-11-18",
-      "sources": [
-        {
-          "titre": "Rockwell Automation Signs Definitive Agreement to Acquire AGILOX",
-          "editeur": "Rockwell Automation",
-          "url": "https://www.rockwellautomation.com/en-au/company/news/press-releases/Rockwell-Automation-Signs-Definitive-Agreement-to-Acquire-AGILOX.html",
-          "date": "2026-11-18",
+          "titre": "GXO and Apptronik expand partnership to scale humanoid deployment",
+          "editeur": "GXO Logistics",
+          "url": "https://gxo.com/news_article/gxo-apptronik-expand-humanoid-robotics-partnership/",
+          "date": "2026-11-12",
           "fiabilite": "primaire"
         }
       ]
     }
   ],
   "chiffre": {
-    "valeur": "20 %",
-    "libelle": "de robots et d'automatismes en plus d'ici 2028 dans les usines nord-américaines de General Motors",
-    "contexte": "Selon deux sources citées par Reuters le 17 novembre ; GM n'a pas confirmé ce chiffre. Le constructeur assemble aussi ses propres robots à Kokomo, dans l'Indiana. Le syndicat UAW y voit une menace pour l'emploi.",
+    "valeur": "152",
+    "libelle": "robots industriels en service pour 10 000 salariés de l'industrie manufacturière, en moyenne dans le monde",
+    "contexte": "Selon les données publiées par la Fédération internationale de robotique (IFR) le 12 novembre. L'Union européenne atteint 240, l'Allemagne 469, la Chine 193 et la Corée du Sud 1 066 ; la France n'est pas citée. C'est un parc en service rapporté à l'emploi, pas un rythme de ventes.",
     "sources": [
       {
-        "titre": "Exclusive-GM plans 20% boost in robotics as factory costs rise",
-        "editeur": "The Star (Reuters)",
-        "url": "https://www.thestar.com.my/tech/tech-news/2026/11/17/exclusive-gm-plans-20-boost-in-robotics-as-factory-costs-rise",
-        "date": "2026-11-17",
-        "fiabilite": "presse"
+        "titre": "Robot Density Highest in South Korea, Singapore and Germany",
+        "editeur": "International Federation of Robotics",
+        "url": "https://ifr.org/ifr-press-releases/news/robot-density-highest-in-south-korea-singapore-and-germany",
+        "date": "2026-11-12",
+        "fiabilite": "primaire"
       },
       {
-        "titre": "EXCLUSIVE-GM plans 20% boost in robotics as factory costs rise",
-        "editeur": "Devdiscourse (Reuters)",
-        "url": "https://www.devdiscourse.com/article/international/4008550-exclusive-gm-plans-20-boost-in-robotics-as-factory-costs-rise",
-        "date": "2026-11-17",
+        "titre": "Global robot density reaches 152 units per 10,000 employees",
+        "editeur": "DC Velocity",
+        "url": "https://www.dcvelocity.com/material-handling/robotics/global-robot-density-reaches-152-units-per-10000-employees",
+        "date": "2026-11-12",
         "fiabilite": "presse"
       }
     ]
   },
   "cas_usage": {
-    "titre": "GlobalFoundries : deux robots Spot inspectent une usine de puces à Singapour",
-    "entreprise": "GlobalFoundries, fabricant de puces, avec Boston Dynamics ; site de Singapour.",
-    "tache_robotisee": "Des rondes d'inspection dans les sous-sols techniques, où se trouvent réseaux, réservoirs de gaz et équipements de soutien.",
-    "reste_manuel": "Non précisé par les deux entreprises.",
-    "resultats_annonces": "Plus de 90 000 inspections depuis avril et 99 % de missions réussies, selon les partenaires. Spot gagne trois autres usines.",
-    "a_retenir": "Un robot éprouvé ouvre la porte au suivant : GlobalFoundries testera l'humanoïde Atlas début 2027.",
+    "titre": "DHL Supply Chain : plus de 9 000 robots déjà au travail en entrepôt",
+    "entreprise": "DHL Supply Chain, la branche logistique de DHL, dans son réseau mondial d'entrepôts.",
+    "tache_robotisee": "Prélever des articles et décharger les camions, notamment avec le robot Stretch de Boston Dynamics.",
+    "reste_manuel": "Les imprévus, l'expertise et les arbitrages restent aux équipes ; DHL dit ne pas viser la suppression de postes.",
+    "resultats_annonces": "Selon DHL : 1,5 milliard d'articles prélevés et 10 millions de déchargements cumulés. Des robots plus adaptables sont en essai.",
+    "a_retenir": "Le robot d'entrepôt est déjà courant à grande échelle ; reste à prouver celui qui s'adapte seul.",
     "sources": [
       {
-        "titre": "Boston Dynamics and GlobalFoundries expand Spot operations and prepare to test Atlas humanoid",
-        "editeur": "Robotics & Automation News",
-        "url": "https://roboticsandautomationnews.com/2026/11/18/boston-dynamics-and-globalfoundries-expand-spot-operations-and-prepare-to-test-atlas-humanoid/107266/",
-        "date": "2026-11-18",
-        "fiabilite": "presse"
-      },
-      {
-        "titre": "Boston Dynamics, GlobalFoundries expand robotics collaboration",
-        "editeur": "Manufacturing Dive",
-        "url": "https://www.manufacturingdive.com/news/boston-dynamics-globalfoundries-expand-robotics-collaboration-spot-atlas/875112/",
-        "date": "2026-11-19",
-        "fiabilite": "presse"
+        "titre": "DHL Supply Chain Doubles Down on Digitalization Strategy, Pilots Adaptive Robotics and AI Orchestration",
+        "editeur": "DHL Supply Chain",
+        "url": "https://www.dhl.com/us-en/home/press/press-archive/2026/dhl-supply-chain-doubles-down-on-digitalization-strategy-pilots-adaptive-robotics-and-ai-orchestration.html",
+        "date": "2026-11-09",
+        "fiabilite": "primaire"
       }
     ]
   },
@@ -276,37 +262,27 @@
       "url": "https://corporate.mesago.com/events/en/press/press-releases/press-releases-events/sps2026-update.html"
     },
     {
+      "debut": "2026-11-25",
+      "fin": "2026-11-26",
+      "evenement": "ROSCon Belgium",
+      "lieu": "Nivelles, Belgique",
+      "pourquoi": "Première édition belge de la conférence des développeurs de ROS, le logiciel libre de nombreux robots.",
+      "url": "https://osralliance.org/event/roscon-belgium-2026/"
+    },
+    {
       "debut": "2026-12-01",
       "fin": "2026-12-02",
       "evenement": "Humanoids Summit",
       "lieu": "San Mateo, États-Unis",
       "pourquoi": "Industriels, chercheurs et investisseurs des robots humanoïdes, pour la troisième édition dans la Silicon Valley.",
       "url": "https://humanoidssummit.com/silicon-valley-2026"
-    },
-    {
-      "debut": "2026-12-08",
-      "fin": "2026-12-11",
-      "evenement": "GITEX World RobotiX",
-      "lieu": "Dubaï, Émirats arabes unis",
-      "pourquoi": "Nouveau salon des humanoïdes et de l'IA incarnée, adossé au GITEX, avec Unitree, UBTECH et DEEP Robotics.",
-      "url": "https://www.gitex.com/robotix"
     }
   ],
   "mot_de_la_semaine": {
-    "terme": "Planification de gestes",
-    "slug": "planification-de-gestes",
-    "definition": "Choisir les mouvements d'un robot et leur ordre pour accomplir une tâche : sur une étagère encombrée, déplacer d'abord un obstacle, puis saisir l'objet. Gemini 4 Hydrogen de Google planifie ainsi la tâche avant d'écrire le programme du bras.",
-    "signal_lie": "2026-S47-08"
+    "terme": "Capteur tactile",
+    "slug": "capteur-tactile",
+    "definition": "Un capteur qui mesure ce que touche la main d'un robot : la force avec laquelle un objet appuie, et parfois le sens dans lequel il glisse. Il aide à saisir sans écraser ni lâcher ; le doigt de Melexis en est un exemple.",
+    "signal_lie": "2026-S47-02"
   },
-  "errata": [
-    {
-      "date": "2026-11-24",
-      "correction": "Édition consolidée le jour de sa publication avec une seconde veille. Ajoutés : Gemini 4 Hydrogen de Google, les humanoïdes de ROBOTERA chez China Post, le rachat d'AGILOX par Rockwell, le micro-robot volant du MIT, le chiffre de General Motors. Retirés : la main XHAND 1 Pro-U de Robotera et l'étude Lazy-MOSAIC ; le partenariat entre GlobalFoundries et Boston Dynamics ne figure plus que dans le cas d'usage. L'agenda a été renouvelé."
-    },
-    {
-      "date": "2026-11-24",
-      "correction": "Genesis AI est installée à Paris : sa zone passe de « monde » à « France ». Sa maturité passe de « commercialisé » à « pilote », car ses robots Eno sont encore en essai chez quelques clients.",
-      "signal_id": "2026-S47-06"
-    }
-  ]
+  "errata": []
 }

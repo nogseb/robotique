@@ -3,48 +3,48 @@
     "terme": "Apprentissage par imitation",
     "slug": "apprentissage-par-imitation",
     "definition": "Le robot apprend un geste à partir d’exemples où la tâche est exécutée. À Gand, Volvo utilise cette méthode pour lui apprendre à placer des pièces dans des supports.",
-    "semaine": "2026-S48"
+    "semaine": "2026-S49"
   },
   {
     "terme": "Apprentissage par renforcement",
     "slug": "apprentissage-par-renforcement",
     "definition": "Une méthode où l'IA apprend par essais et erreurs, en recevant une récompense quand elle réussit. Eka l'utilise en simulation : son robot s'exerce des milliers d'heures dans un monde virtuel avant de toucher un objet réel.",
-    "semaine": "2026-S43"
+    "semaine": "2026-S44"
   },
   {
     "terme": "Caméra de profondeur",
     "slug": "camera-de-profondeur",
     "definition": "Une caméra de profondeur mesure à quelle distance se trouvent les points d’une scène. Elle aide un robot à repérer le relief d’un objet avant de le saisir ; RealSense, que vient de racheter Cognex, en fabrique.",
-    "semaine": "2026-S49"
+    "semaine": "2026-S50"
   },
   {
     "terme": "Capteur tactile",
     "slug": "capteur-tactile",
     "definition": "Un capteur qui mesure ce que touche la main d'un robot : la force avec laquelle un objet appuie, et parfois le sens dans lequel il glisse. Il aide à saisir sans écraser ni lâcher ; le doigt de Melexis en est un exemple.",
-    "semaine": "2026-S46"
+    "semaine": "2026-S47"
   },
   {
     "terme": "Planification de gestes",
     "slug": "planification-de-gestes",
     "definition": "Choisir les mouvements d'un robot et leur ordre pour accomplir une tâche : sur une étagère encombrée, déplacer d'abord un obstacle, puis saisir l'objet. Gemini 4 Hydrogen de Google planifie ainsi la tâche avant d'écrire le programme du bras.",
-    "semaine": "2026-S47"
+    "semaine": "2026-S48"
   },
   {
     "terme": "Robot en tant que service (RaaS)",
     "slug": "raas",
     "definition": "Un modèle où l'entreprise loue le robot avec son logiciel et sa maintenance, au lieu de l'acheter. GXO utilise ce modèle pour ses humanoïdes Digit depuis 2024 ; Sereact l'applique chez Otto Group.",
-    "semaine": "2026-S44"
+    "semaine": "2026-S45"
   },
   {
     "terme": "Téléopération",
     "slug": "teleoperation",
     "definition": "Le pilotage d'un robot à distance par une personne, à l'aide de caméras et de commandes. Tutor Intelligence y recourt quand ses robots hésitent ; le Forefront de Renault et John Cockerill est piloté de cette façon.",
-    "semaine": "2026-S45"
+    "semaine": "2026-S46"
   },
   {
     "terme": "VLA (vision-langage-action)",
     "slug": "vla",
     "definition": "Un modèle d'IA qui reçoit des images et une consigne en langage courant, puis produit directement les mouvements du robot. C'est ce type de modèle que Physical Intelligence propose désormais en location.",
-    "semaine": "2026-S42"
+    "semaine": "2026-S43"
   }
 ]

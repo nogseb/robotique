@@ -1,139 +1,195 @@
 {
-  "numero": 7,
+  "numero": 6,
   "semaine_iso": "2026-S49",
   "periode": {
-    "debut": "2026-11-30",
-    "fin": "2026-12-06"
+    "debut": "2026-11-23",
+    "fin": "2026-11-29"
   },
-  "date_publication": "2026-12-07",
+  "date_publication": "2026-11-30",
   "essentiel": [
-    "La Chine soumettra à licence, dès le 29 décembre, l'export de certains robots à pattes, de leurs articulations et de leurs logiciels.",
-    "La start-up parisienne Enchanted Tools, qui fabrique le robot Mirokaï, est en liquidation judiciaire et cherche un repreneur.",
-    "Selon Boston Dynamics, ses robots Stretch ont déchargé plus de 50 millions de cartons chez ses clients."
+    "Pilotés par des modèles de langage, des humanoïdes simulés se déplacent sans peine mais échouent encore à saisir la plupart des objets.",
+    "Volvo Cars entraîne des humanoïdes à placer des pièces dans son usine de Gand et vise une mise en production à la mi-2027.",
+    "Pour les fêtes, Fnac Darty complète sa flotte de robots à Massy par 25 machines louées, selon Exotec."
   ],
   "signaux": [
+    {
+      "id": "2026-S49-01",
+      "rubrique": "materiel",
+      "rubrique_secondaire": "ia",
+      "repere": "Inbolt Standard",
+      "titre": "Universal Robots intègre la vision d'Inbolt à ses robots Gen 7",
+      "fait": "La caméra repère les pièces en relief. Le calcul tourne sur le boîtier qui pilote le robot, sans ordinateur industriel séparé.",
+      "portee": "Le bras corrige sa trajectoire selon la position de la pièce. Universal Robots propose le logiciel sous licence.",
+      "type": "produit",
+      "maturite": "commercialise",
+      "zone": "europe",
+      "horizon": "moins-1-an",
+      "acteurs": [
+        "Inbolt",
+        "Universal Robots"
+      ],
+      "chiffres_selon_entreprise": false,
+      "date_evenement": "2026-11-24",
+      "sources": [
+        {
+          "titre": "Universal Robots and Inbolt make AI-powered 3D vision guidance easier to deploy and scale with native Gen 7 robot integration",
+          "editeur": "Inbolt",
+          "url": "https://www.inbolt.com/resources/newsroom/universal-robots-vision-guidance-gen-7/",
+          "date": "2026-11-24",
+          "fiabilite": "primaire"
+        },
+        {
+          "titre": "Universal Robots and Inbolt make AI-powered 3D vision guidance easier to deploy and scale with native Gen 7 robot integration",
+          "editeur": "Universal Robots",
+          "url": "https://www.universal-robots.com/news-and-media/news-center/universal-robots-and-inbolt-make-ai-powered-3d-vision-guidance-easier-to-deploy-and-scale-with-native-gen-7-robot-integration/",
+          "date": "2026-11-24",
+          "fiabilite": "primaire"
+        }
+      ]
+    },
     {
       "id": "2026-S49-02",
       "rubrique": "materiel",
       "rubrique_secondaire": null,
-      "repere": "Capteur en toile",
-      "titre": "L’EPFL s’inspire des toiles d’araignée pour améliorer le toucher",
-      "fait": "Imprimés en polymère conducteur, ces capteurs inspirés des toiles d'araignée repèrent la zone touchée dans plus de 92 % des cas, mieux qu'une grille.",
-      "portee": "L’avantage persiste après la coupure de certaines mailles. Les chercheurs ont testé des prototypes pour un doigt et un bras robotisés.",
-      "type": "recherche",
-      "maturite": "recherche",
-      "zone": "europe",
-      "horizon": "1-3-ans",
+      "repere": "XPeng IRON",
+      "titre": "XPeng détaille le matériel de son humanoïde IRON à Guangzhou",
+      "fait": "Selon XPeng, plus de 1 500 points de détection du contact équipent le robot pour l'aider à doser la force qu'il applique.",
+      "portee": "XPeng fixe à janvier 2027 le début prévu de la production en série. Il prévoit de former IRON à l'accueil dans ses magasins.",
+      "type": "produit",
+      "maturite": "demo",
+      "zone": "chine",
+      "horizon": "moins-1-an",
       "acteurs": [
-        "École polytechnique fédérale de Lausanne",
-        "Institut Max Planck pour les systèmes intelligents",
-        "Université d’Oxford",
-        "Université Queen Mary de Londres",
-        "Université de Bristol"
+        "XPeng"
       ],
-      "chiffres_selon_entreprise": false,
-      "date_evenement": "2026-12-04",
+      "chiffres_selon_entreprise": true,
+      "date_evenement": "2026-11-25",
       "sources": [
         {
-          "titre": "Spider‐Web Inspired Soft Sensor Designs for Robust Information Transfer",
-          "editeur": "Advanced Science",
-          "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78928",
-          "date": "2026-12-04",
+          "titre": "XPENG ACHIEVES NEW MILESTONE IN HUMANOID ROBOTICS AS IRON BRINGS HUMAN-CENTRIC INTELLIGENCE INTO THE MASS PRODUCTION ERA",
+          "editeur": "XPeng",
+          "url": "https://www.xpeng.com/news/01a22a694384a1e838d68a02a211027c",
+          "date": "2026-11-25",
           "fiabilite": "primaire"
-        },
+        }
+      ]
+    },
+    {
+      "id": "2026-S49-03",
+      "rubrique": "ia",
+      "rubrique_secondaire": null,
+      "repere": "WALL-OSS-1.0",
+      "titre": "X Square Robot teste son modèle sur des tâches nouvelles",
+      "fait": "WALL-OSS-1.0 transforme des images et des consignes en gestes. Selon X Square Robot, il réussit 55,1 % des 312 tâches testées.",
+      "portee": "Le modèle est évalué sur de vrais robots, sans entraînement propre à chaque tâche. Le fabricant publie lui-même le résultat.",
+      "type": "produit",
+      "maturite": "demo",
+      "zone": "chine",
+      "horizon": "1-3-ans",
+      "acteurs": [
+        "X Square Robot"
+      ],
+      "chiffres_selon_entreprise": true,
+      "date_evenement": "2026-11-23",
+      "sources": [
         {
-          "titre": "Spider webs spun into smarter sensors",
-          "editeur": "Université de Bristol",
-          "url": "https://www.bristol.ac.uk/news/2026/december/spider-webs-spun-into-smarter-sensors.html",
-          "date": "2026-12-04",
+          "titre": "WALL-OSS-1.0: Understand More, Act Better",
+          "editeur": "X Square Robot",
+          "url": "https://x2robot.com/blogs/wall-oss-1-en/",
+          "date": "2026-11-23",
           "fiabilite": "primaire"
         }
       ]
     },
     {
       "id": "2026-S49-07",
-      "rubrique": "materiel",
+      "rubrique": "ia",
       "rubrique_secondaire": null,
-      "repere": "Proception Pro-1",
-      "titre": "Proception livre Pro-1, un robot de recherche à deux bras pour 65 000 USD",
-      "fait": "Ses deux mains à tendons comptent 20 articulations chacune. Il apprend à partir de gestes humains enregistrés avec un gant à capteurs.",
-      "portee": "Selon Proception, les mains seules coûtent 50 000 USD. Le robot vise les laboratoires et les industriels qui testent la manipulation fine.",
-      "type": "produit",
-      "maturite": "commercialise",
-      "zone": "etats-unis",
-      "horizon": "moins-1-an",
+      "repere": "AA-Robotics-Sim",
+      "titre": "Des modèles de langage pilotent un humanoïde simulé, sans savoir encore saisir",
+      "fait": "Artificial Analysis confie un Unitree G1 virtuel à des modèles d'IA généralistes. Le meilleur, GPT-6.2 Astra, obtient 71 sur 100 sur dix tâches.",
+      "portee": "Tous se déplacent sans faute, mais aucun ne remplit le lave-vaisselle : saisir un objet reste le point faible, 40 sur 100 au mieux.",
+      "type": "etude",
+      "maturite": "recherche",
+      "zone": "monde",
+      "horizon": "1-3-ans",
       "acteurs": [
-        "Proception"
+        "Artificial Analysis",
+        "Unitree"
       ],
-      "chiffres_selon_entreprise": true,
-      "date_evenement": "2026-12-01",
+      "chiffres_selon_entreprise": false,
+      "date_evenement": "2026-11-25",
       "sources": [
         {
-          "titre": "Proception takes hands-first approach with Pro-1 robot",
-          "editeur": "The Robot Report",
-          "url": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
-          "date": "2026-12-01",
-          "fiabilite": "presse"
+          "titre": "Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1",
+          "editeur": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/aa-robotics-sim",
+          "date": "2026-11-25",
+          "fiabilite": "primaire"
         }
       ]
     },
     {
-      "id": "2026-S49-04",
-      "rubrique": "ia",
-      "rubrique_secondaire": null,
-      "repere": "Amazon FAR-1",
-      "titre": "Amazon présente FAR-1 pour analyser ce que voit un robot",
-      "fait": "Le modèle traite dans un même système les consignes, les images et les distances. Le rapport le teste sur des tâches de perception.",
-      "portee": "Selon Amazon, il équipe déjà environ 500 robots en production, dix fois plus en 2027. Ni les tâches ni les sites ne sont précisés.",
-      "type": "produit",
+      "id": "2026-S49-05",
+      "rubrique": "usages",
+      "rubrique_secondaire": "ia",
+      "repere": "Volvo AEON",
+      "titre": "Volvo Cars entraîne les humanoïdes AEON dans son usine de Gand",
+      "fait": "Les équipes forment les robots d'Hexagon à reproduire des gestes pour placer des pièces dans des supports.",
+      "portee": "Volvo Cars prévoit un pilote au premier semestre 2027 et vise une utilisation en production à partir de la mi-2027.",
+      "type": "partenariat",
       "maturite": "pilote",
-      "zone": "etats-unis",
+      "zone": "europe",
       "horizon": "moins-1-an",
       "acteurs": [
-        "Amazon Frontier AI & Robotics"
+        "Volvo Cars",
+        "Hexagon Robotics"
       ],
-      "chiffres_selon_entreprise": true,
-      "date_evenement": "2026-12-04",
+      "chiffres_selon_entreprise": false,
+      "date_evenement": "2026-11-26",
       "sources": [
         {
-          "titre": "FAR-1: a robotics-native omni model",
-          "editeur": "Amazon Frontier AI & Robotics",
-          "url": "https://far.amazon/blog/far-1-base/",
-          "date": "2026-12-04",
-          "fiabilite": "primaire"
-        },
-        {
-          "titre": "FAR-1: a robotics-native omni-model",
-          "editeur": "Amazon Frontier AI & Robotics (rapport technique)",
-          "url": "https://far.amazon/FAR_1_tech_report.pdf",
-          "date": "2026-12-04",
+          "titre": "Volvo Cars entraine les robots humanoïdes d’Hexagon Robotics pour la production",
+          "editeur": "Volvo Cars",
+          "url": "https://www.volvocars.com/fr-be/media/press-releases/6FFF067A18F752A7/",
+          "date": "2026-11-26",
           "fiabilite": "primaire"
         }
       ]
     },
     {
       "id": "2026-S49-08",
-      "rubrique": "ia",
-      "rubrique_secondaire": null,
-      "repere": "Embo Cortex",
-      "titre": "Embo présente Cortex, un modèle d'IA qui pilote un humanoïde depuis le cloud",
-      "fait": "Entraîné sur des vidéos du web puis sur les robots d'Embo, ce modèle de 35 milliards de paramètres enchaîne plus de 40 gestes ménagers, selon Embo.",
-      "portee": "Les démonstrations viennent d'Embo, sans essai indépendant. Le modèle tourne sur des serveurs distants, pas dans le robot.",
-      "type": "produit",
-      "maturite": "demo",
+      "rubrique": "usages",
+      "rubrique_secondaire": "ia",
+      "repere": "Embo",
+      "titre": "La start-up Embo lève 110 M USD pour bâtir un « cerveau » de robots humanoïdes",
+      "fait": "Selon Embo, ce tour d'amorçage est mené par Andreessen Horowitz, avec Khosla Ventures, DST Global et NVIDIA. La valorisation n'est pas communiquée.",
+      "portee": "Son modèle apprend d'abord sur des vidéos du web, puis sur des robots. Embo ne donne aucun calendrier de déploiement commercial.",
+      "type": "financement",
+      "maturite": "recherche",
       "zone": "etats-unis",
       "horizon": "1-3-ans",
       "acteurs": [
-        "Embo"
+        "Embo",
+        "Andreessen Horowitz",
+        "Khosla Ventures",
+        "NVIDIA"
       ],
       "chiffres_selon_entreprise": true,
-      "date_evenement": "2026-11-30",
+      "date_evenement": "2026-11-23",
       "sources": [
         {
-          "titre": "New humanoid brain with 35 billion parameters tackles 40+ chores without human help",
-          "editeur": "Interesting Engineering",
-          "url": "https://interestingengineering.com/ai-robotics/new-humanoid-brain-with-35-billion-parameters",
-          "date": "2026-11-30",
+          "titre": "Embo emerges from stealth with $110M a16z-led seed",
+          "editeur": "Let's Data Science",
+          "url": "https://letsdatascience.com/news/embo-emerges-from-stealth-with-110m-a16z-led-seed-e1730c1f",
+          "date": "2026-11-28",
+          "fiabilite": "presse"
+        },
+        {
+          "titre": "Startup emerges from stealth to build robot brains",
+          "editeur": "TechTarget",
+          "url": "https://www.techtarget.com/news/startup-emerges-from-stealth-to-build-robot-brains/876101/",
+          "date": "2026-12-02",
           "fiabilite": "presse"
         }
       ]
@@ -141,187 +197,107 @@
     {
       "id": "2026-S49-09",
       "rubrique": "usages",
-      "rubrique_secondaire": "materiel",
-      "repere": "Chine, robots à pattes",
-      "titre": "La Chine soumet à licence l'export de certains robots à pattes",
-      "fait": "Dès le 29 décembre, exporter un robot à pattes lourd, rapide ou à longue portée, ses articulations puissantes ou ses logiciels exigera une licence.",
-      "portee": "Ce n'est pas une interdiction. Les robots à deux jambes échappent aux seuils matériels, pas aux logiciels ni aux technologies.",
-      "type": "reglementation",
-      "maturite": "commercialise",
-      "zone": "chine",
-      "horizon": "moins-1-an",
-      "acteurs": [
-        "Ministère chinois du Commerce",
-        "Administration générale des douanes"
-      ],
-      "chiffres_selon_entreprise": false,
-      "date_evenement": "2026-11-30",
-      "sources": [
-        {
-          "titre": "商务部 海关总署公布对部分腿式机器人相关物项实施出口管制的决定",
-          "editeur": "Xinhua (texte du ministère du Commerce)",
-          "url": "https://xinhuanet.com/fortune/20261130/f60cc97f4bca4de198c1aa3b063125aa/c.html",
-          "date": "2026-11-30",
-          "fiabilite": "primaire"
-        },
-        {
-          "titre": "China introduces export controls on certain robots and related technology",
-          "editeur": "TechNode",
-          "url": "https://technode.com/2026/12/01/china-introduces-export-controls-on-certain-robots-and-related-technology/",
-          "date": "2026-12-01",
-          "fiabilite": "presse"
-        }
-      ]
-    },
-    {
-      "id": "2026-S49-10",
-      "rubrique": "usages",
       "rubrique_secondaire": null,
-      "repere": "Enchanted Tools",
-      "titre": "Le parisien Enchanted Tools, créateur du robot Mirokaï, en liquidation",
-      "fait": "Faute d'avoir bouclé une levée de fonds, la start-up de Jérôme Monceaux, cocréateur de Nao et Pepper, cherche un repreneur d'ici le 11 décembre.",
-      "portee": "L'activité continue jusqu'à mi-décembre. Mirokaï, robot d'accueil monté sur une boule, était en essai en Europe, aux États-Unis et au Japon.",
+      "repere": "Korben",
+      "titre": "Korben lève 10,2 M€ pour coordonner des robots de service de toutes marques",
+      "fait": "Son logiciel fait dialoguer des robots de nettoyage, de livraison ou d'accueil de marques différentes. Bpifrance apporte 2 M€, Tiresias Angels l'essentiel.",
+      "portee": "Selon Korben, l'entreprise est déjà rentable et va recruter 70 personnes. Valorisation annoncée : 36,2 M€.",
       "type": "financement",
-      "maturite": "pilote",
+      "maturite": "commercialise",
       "zone": "france",
       "horizon": "moins-1-an",
       "acteurs": [
-        "Enchanted Tools"
-      ],
-      "chiffres_selon_entreprise": false,
-      "date_evenement": "2026-12-02",
-      "sources": [
-        {
-          "titre": "Enchanted Tools enters liquidation, seeks buyer",
-          "editeur": "The Robot Report",
-          "url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
-          "date": "2026-12-02",
-          "fiabilite": "presse"
-        },
-        {
-          "titre": "Robotique : la startup Enchanted Tools placée en liquidation judiciaire",
-          "editeur": "Maddyness",
-          "url": "https://www.maddyness.com/2026/12/03/robotique-la-startup-enchanted-tools-placee-en-liquidation-judiciaire/",
-          "date": "2026-12-03",
-          "fiabilite": "presse"
-        }
-      ]
-    },
-    {
-      "id": "2026-S49-05",
-      "rubrique": "usages",
-      "rubrique_secondaire": "materiel",
-      "repere": "Cognex et RealSense",
-      "titre": "Cognex finalise le rachat de RealSense",
-      "fait": "Selon Cognex, le rachat est conclu le 1er décembre pour environ 500 millions de dollars, sous réserve d’ajustements.",
-      "portee": "Les caméras qui mesurent le relief chez RealSense rejoignent un groupe spécialisé dans le contrôle visuel des lignes de production.",
-      "type": "financement",
-      "maturite": "commercialise",
-      "zone": "etats-unis",
-      "horizon": "moins-1-an",
-      "acteurs": [
-        "Cognex",
-        "RealSense"
+        "Korben",
+        "Tiresias Angels",
+        "Bpifrance"
       ],
       "chiffres_selon_entreprise": true,
-      "date_evenement": "2026-12-01",
+      "date_evenement": "2026-11-26",
       "sources": [
         {
-          "titre": "Cognex Corporation, formulaire 8-K",
-          "editeur": "Cognex (via la SEC)",
-          "url": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/cgnx-20261201.htm",
-          "date": "2026-12-02",
-          "fiabilite": "primaire"
-        },
-        {
-          "titre": "Cognex Completes Acquisition of RealSense",
-          "editeur": "Cognex (via la SEC)",
-          "url": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/a12126-8kxexhibit991.htm",
-          "date": "2026-12-02",
-          "fiabilite": "primaire"
+          "titre": "Korben lève 10 millions d’euros pour devenir le «cerveau» européen de la robotique",
+          "editeur": "Maddyness",
+          "url": "https://www.maddyness.com/2026/11/26/korben-leve-10-millions-deuros-pour-devenir-le-cerveau-europeen-de-la-robotique/",
+          "date": "2026-11-26",
+          "fiabilite": "presse"
         }
       ]
     }
   ],
   "chiffre": {
-    "valeur": "Plus de 50 millions",
-    "libelle": "de cartons déchargés par les robots Stretch",
-    "contexte": "Le 2 décembre, Boston Dynamics annonce ce cumul chez ses clients. Le constructeur estime la cadence actuelle à environ 800 000 cartons par semaine, tous sites confondus.",
+    "valeur": "1 à 3 %",
+    "libelle": "du temps d'un essai pendant lequel l'humanoïde simulé bouge vraiment, quand un modèle de langage le pilote",
+    "contexte": "Selon Artificial Analysis, qui publie ce test le 25 novembre. Le reste du temps, le modèle examine les images de la caméra, raisonne et écrit le programme du geste suivant.",
     "sources": [
       {
-        "titre": "Boston Dynamics Stretch Robots Have Autonomously Unloaded 50 Million Boxes",
-        "editeur": "Boston Dynamics",
-        "url": "https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes",
-        "date": "2026-12-02",
+        "titre": "Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1",
+        "editeur": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/articles/aa-robotics-sim",
+        "date": "2026-11-25",
         "fiabilite": "primaire"
       }
     ]
   },
   "cas_usage": {
-    "titre": "Chez Arvato, Stretch décharge les cartons arrivés en vrac",
-    "entreprise": "Arvato, campus logistique de Louisville, aux États-Unis.",
-    "tache_robotisee": "Un bras à ventouses saisit les cartons dans les conteneurs et les pose sur un convoyeur.",
-    "reste_manuel": "Un opérateur place le robot dans le camion avant le déchargement.",
-    "resultats_annonces": "Selon Arvato, deux robots étaient en service en octobre 2024. Le client figure toujours dans le bilan de Boston Dynamics du 2 décembre 2026.",
-    "a_retenir": "Le robot prend en charge le déchargement carton par carton, de l’intérieur du conteneur jusqu’au convoyeur.",
+    "titre": "À Massy, des robots loués renforcent la préparation des commandes",
+    "entreprise": "Fnac Darty, entrepôt de Massy (Essonne).",
+    "tache_robotisee": "Les robots Skypod apportent les bacs de jeux et jouets aux postes de préparation.",
+    "reste_manuel": "Aux postes, les équipes prélèvent les articles pour préparer les commandes.",
+    "resultats_annonces": "Selon Exotec, le site traite de 10 000 à 15 000 lignes de commande par jour avec 36 robots. Le 25 novembre, le fournisseur annonce une capacité de 35 000 avec 25 robots loués en renfort.",
+    "a_retenir": "Une partie de la flotte a été reconditionnée. La location permet d’ajouter des robots pour les fêtes.",
     "sources": [
       {
-        "titre": "Successful implementation of first Boston Dynamics robots",
-        "editeur": "Arvato",
-        "url": "https://arvato.com/about/insights/successful-implementation-of-first-boston-dynamics-robots",
-        "date": "2024-10-29",
+        "titre": "Pour le Black Friday, Exotec accompagne Fnac Darty dans le renforcement de ses capacités logistiques",
+        "editeur": "Exotec",
+        "url": "https://www.exotec.com/fr/news/pour-le-black-friday-exotec-accompagne-fnac-darty-dans-le-renforcement-de-ses-capacites-logistiques/",
+        "date": "2026-11-25",
         "fiabilite": "primaire"
       },
       {
-        "titre": "Boston Dynamics Stretch Robots Have Autonomously Unloaded 50 Million Boxes",
-        "editeur": "Boston Dynamics",
-        "url": "https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes",
-        "date": "2026-12-02",
-        "fiabilite": "primaire"
+        "titre": "Fnac Darty robotise sa logistique jouets à Massy avec Exotec",
+        "editeur": "E-commerce Mag",
+        "url": "https://www.ecommercemag.fr/logistique-1222/strategie-logistique-2177/fnac-darty-robotise-sa-logistique-jouets-a-massy-avec-exotec-61300",
+        "date": "2026-11-25",
+        "fiabilite": "presse"
       }
     ]
   },
   "agenda": [
     {
-      "debut": "2026-12-08",
-      "fin": "2026-12-10",
-      "evenement": "OMRON Robotics Roadshow",
-      "lieu": "Annecy, France",
-      "pourquoi": "Démonstrations de robots pour la soudure, le transfert de produits et le transport de chariots.",
-      "url": "https://robotics.omron.com/omron-robotics-roadshow-annecy/"
+      "debut": "2026-12-03",
+      "fin": "2026-12-04",
+      "evenement": "ROS-Industrial Conference Europe",
+      "lieu": "Stuttgart, Allemagne",
+      "pourquoi": "Retours d'usine sur ROS, un ensemble de logiciels libres pour programmer les robots.",
+      "url": "https://www.ipa.fraunhofer.de/en/Events/2026/ros-industrial-conference.html"
     },
     {
-      "debut": "2026-12-09",
+      "debut": "2026-12-07",
       "fin": "2026-12-09",
-      "evenement": "RE:HOME",
-      "lieu": "Lille, France",
-      "pourquoi": "Présentation d’un projet européen sur la robotique pour la rééducation des enfants.",
-      "url": "https://openagenda.com/fr/economie-mel/events/34001879_rehome-la-robotique-au-service-de-la-reeducation-des-enfants"
+      "evenement": "Conférence internationale Humanoids",
+      "lieu": "Santa Clara, États-Unis",
+      "pourquoi": "Recherche sur l'équilibre, la marche et la manipulation des robots humanoïdes.",
+      "url": "https://www.ieee-ras.org/event/2026-ieee-ras-25th-international-conference-on-humanoid-robots-humanoids-68892/"
     },
     {
       "debut": "2026-12-16",
       "fin": "2026-12-20",
-      "evenement": "Conférence internationale ROBIO",
+      "evenement": "IEEE ROBIO",
       "lieu": "Tengchong, Chine",
-      "pourquoi": "Travaux de recherche sur les robots inspirés du vivant et leurs méthodes de contrôle.",
+      "pourquoi": "Conférence sur les robots inspirés du vivant et leurs méthodes de contrôle.",
       "url": "https://www.robio2026.org/"
     }
   ],
   "mot_de_la_semaine": {
-    "terme": "Caméra de profondeur",
-    "slug": "camera-de-profondeur",
-    "definition": "Une caméra de profondeur mesure à quelle distance se trouvent les points d’une scène. Elle aide un robot à repérer le relief d’un objet avant de le saisir ; RealSense, que vient de racheter Cognex, en fabrique.",
+    "terme": "Apprentissage par imitation",
+    "slug": "apprentissage-par-imitation",
+    "definition": "Le robot apprend un geste à partir d’exemples où la tâche est exécutée. À Gand, Volvo utilise cette méthode pour lui apprendre à placer des pièces dans des supports.",
     "signal_lie": "2026-S49-05"
   },
   "errata": [
     {
       "date": "2026-12-07",
-      "correction": "Édition consolidée le jour de sa publication avec une seconde veille. Ajoutés : le contrôle chinois des exportations de robots à pattes, la liquidation d'Enchanted Tools, le robot Pro-1 de Proception et le modèle Cortex d'Embo. Retirés : la caméra OAK 4 Lite de Luxonis, l'étude RoboBuilder et la levée de Carvolix. Le mot de la semaine est désormais relié au rachat de RealSense par Cognex."
-    },
-    {
-      "date": "2026-12-07",
-      "signal_id": "2026-S49-04",
-      "correction": "Amazon indique que FAR-1 équipe déjà environ 500 robots en production, avec un déploiement dix fois plus large prévu en 2027 : sa maturité passe de « recherche » à « pilote »."
+      "correction": "Édition consolidée avec une seconde veille. Ajoutés : le test AA-Robotics-Sim d'Artificial Analysis, la levée d'Embo et celle de la start-up française Korben. Retirés : l'étude SWEEP-Bench, prépublication non relue, et la levée de coprod, dont les composants sont encore au stade du prototype. Le chiffre de la semaine et la première phrase de l'essentiel ont été remplacés."
     }
   ]
 }

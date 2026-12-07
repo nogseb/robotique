@@ -1,9 +1,9 @@
 [
   {
     "numero": 7,
-    "semaine_iso": "2026-S49",
+    "semaine_iso": "2026-S50",
     "date_publication": "2026-12-07",
-    "url": "https://nogues.app/robotique/2026-S49/",
+    "url": "https://nogues.app/robotique/2026-S50/",
     "essentiel": [
       "La Chine soumettra à licence, dès le 29 décembre, l'export de certains robots à pattes, de leurs articulations et de leurs logiciels.",
       "La start-up parisienne Enchanted Tools, qui fabrique le robot Mirokaï, est en liquidation judiciaire et cherche un repreneur.",
@@ -12,9 +12,9 @@
   },
   {
     "numero": 6,
-    "semaine_iso": "2026-S48",
+    "semaine_iso": "2026-S49",
     "date_publication": "2026-11-30",
-    "url": "https://nogues.app/robotique/2026-S48/",
+    "url": "https://nogues.app/robotique/2026-S49/",
     "essentiel": [
       "Pilotés par des modèles de langage, des humanoïdes simulés se déplacent sans peine mais échouent encore à saisir la plupart des objets.",
       "Volvo Cars entraîne des humanoïdes à placer des pièces dans son usine de Gand et vise une mise en production à la mi-2027.",
@@ -23,9 +23,9 @@
   },
   {
     "numero": 5,
-    "semaine_iso": "2026-S47",
+    "semaine_iso": "2026-S48",
     "date_publication": "2026-11-24",
-    "url": "https://nogues.app/robotique/2026-S47/",
+    "url": "https://nogues.app/robotique/2026-S48/",
     "essentiel": [
       "La start-up parisienne Genesis AI lève 500 millions de dollars pour son robot Eno, dont 30 à 40 exemplaires sont en essai.",
       "En Chine, des humanoïdes trient des colis dans 11 centres de China Post, au rythme d'un employé expérimenté selon leur fabricant.",
@@ -34,9 +34,9 @@
   },
   {
     "numero": 4,
-    "semaine_iso": "2026-S46",
+    "semaine_iso": "2026-S47",
     "date_publication": "2026-11-16",
-    "url": "https://nogues.app/robotique/2026-S46/",
+    "url": "https://nogues.app/robotique/2026-S47/",
     "essentiel": [
       "L'allemand Agile Robots lève 500 millions de dollars, menés par SoftBank, pour produire davantage et s'implanter aux États-Unis.",
       "La Chine bloque le rachat d'ABB Robotics par SoftBank, prévu pour 5,4 milliards de dollars : la géopolitique pèse sur la robotique.",
@@ -45,9 +45,9 @@
   },
   {
     "numero": 3,
-    "semaine_iso": "2026-S45",
+    "semaine_iso": "2026-S46",
     "date_publication": "2026-11-10",
-    "url": "https://nogues.app/robotique/2026-S45/",
+    "url": "https://nogues.app/robotique/2026-S46/",
     "essentiel": [
       "Agility Robotics, qui fabrique le robot humanoïde Digit, entre en Bourse à New York après avoir bouclé sa fusion le 4 novembre.",
       "Renault et le belge John Cockerill présentent un robot terrestre militaire piloté à distance, que l'armée française doit tester sous peu.",
@@ -56,9 +56,9 @@
   },
   {
     "numero": 2,
-    "semaine_iso": "2026-S44",
+    "semaine_iso": "2026-S45",
     "date_publication": "2026-11-04",
-    "url": "https://nogues.app/robotique/2026-S44/",
+    "url": "https://nogues.app/robotique/2026-S45/",
     "essentiel": [
       "Washington juge que les robots importés menacent sa sécurité nationale et ouvre 180 jours de négociations avant d'éventuels droits de douane.",
       "Walmart engage 6 milliards de dollars avec Symbotic pour 25 entrepôts : les gros contrats vont à l'automatisation d'entrepôt, pas aux humanoïdes.",
@@ -67,9 +67,9 @@
   },
   {
     "numero": 1,
-    "semaine_iso": "2026-S43",
+    "semaine_iso": "2026-S44",
     "date_publication": "2026-10-26",
-    "url": "https://nogues.app/robotique/2026-S43/",
+    "url": "https://nogues.app/robotique/2026-S44/",
     "essentiel": [
       "Tesla a lancé la production d'Optimus en Californie, mais sans client annoncé : le robot reste pour l'instant au stade de la démonstration.",
       "Deux start-up lèvent 240 millions de dollars pour donner un cerveau aux robots : l'une les forme avec des vidéos humaines, l'autre par le toucher.",
@@ -78,9 +78,9 @@
   },
   {
     "numero": 0,
-    "semaine_iso": "2026-S42",
+    "semaine_iso": "2026-S43",
     "date_publication": "2026-10-19",
-    "url": "https://nogues.app/robotique/2026-S42/",
+    "url": "https://nogues.app/robotique/2026-S43/",
     "essentiel": [
       "L'IA des robots devient un service : le même jour, Physical Intelligence et Google ont ouvert l'accès à leurs modèles aux développeurs.",
       "Les cinq grandes levées de la semaine, 510 millions de dollars au total, sont allées à des acteurs spécialisés ; aucune à un humanoïde.",
