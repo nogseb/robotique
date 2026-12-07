@@ -1,0 +1,275 @@
+{
+  "numero": 7,
+  "semaine_iso": "2026-S49",
+  "periode": {
+    "debut": "2026-11-30",
+    "fin": "2026-12-06"
+  },
+  "date_publication": "2026-12-07",
+  "essentiel": [
+    "Des chercheurs ont fabriqué des capteurs souples inspirés des toiles d’araignée pour mieux localiser le point de contact.",
+    "Selon Cognex, le rachat du fabricant de caméras RealSense a été finalisé pour environ 500 millions de dollars.",
+    "Selon Boston Dynamics, ses robots Stretch ont déchargé plus de 50 millions de cartons chez ses clients."
+  ],
+  "signaux": [
+    {
+      "id": "2026-S49-01",
+      "rubrique": "materiel",
+      "rubrique_secondaire": null,
+      "repere": "OAK 4 Lite",
+      "titre": "Luxonis ouvre les précommandes d’une caméra qui calcule le relief",
+      "fait": "L’OAK 4 Lite estime les distances et peut repérer des objets directement dans la caméra, avant d’envoyer les résultats au robot.",
+      "portee": "Le robot reçoit des résultats déjà calculés. Les premières expéditions sont prévues fin décembre pour le modèle avec connexion réseau.",
+      "type": "produit",
+      "maturite": "commercialise",
+      "zone": "monde",
+      "horizon": "moins-1-an",
+      "acteurs": [
+        "Luxonis"
+      ],
+      "chiffres_selon_entreprise": false,
+      "date_evenement": "2026-12-03",
+      "sources": [
+        {
+          "titre": "Introducing: OAK 4 Lite and OAK 4 Lite ToF",
+          "editeur": "Luxonis",
+          "url": "https://discuss.luxonis.com/blog/7104-introducing-oak-4-lite-and-oak-4-lite-tof",
+          "date": "2026-12-03",
+          "fiabilite": "primaire"
+        },
+        {
+          "titre": "OAK 4 Lite",
+          "editeur": "Luxonis (fiche produit)",
+          "url": "https://shop.luxonis.com/products/oak-4-lite",
+          "date": "2026-12-03",
+          "fiabilite": "primaire"
+        }
+      ]
+    },
+    {
+      "id": "2026-S49-02",
+      "rubrique": "materiel",
+      "rubrique_secondaire": null,
+      "repere": "Capteur en toile",
+      "titre": "L’EPFL s’inspire des toiles d’araignée pour améliorer le toucher",
+      "fait": "En laboratoire, les capteurs souples en toile localisent mieux une pression que des capteurs en grille ou en cercles concentriques.",
+      "portee": "L’avantage persiste après la coupure de certaines mailles. Les chercheurs ont testé des prototypes pour un doigt et un bras robotisés.",
+      "type": "recherche",
+      "maturite": "recherche",
+      "zone": "europe",
+      "horizon": "1-3-ans",
+      "acteurs": [
+        "École polytechnique fédérale de Lausanne",
+        "Institut Max Planck pour les systèmes intelligents",
+        "Université d’Oxford",
+        "Université Queen Mary de Londres",
+        "Université de Bristol"
+      ],
+      "chiffres_selon_entreprise": false,
+      "date_evenement": "2026-12-04",
+      "sources": [
+        {
+          "titre": "Spider‐Web Inspired Soft Sensor Designs for Robust Information Transfer",
+          "editeur": "Advanced Science",
+          "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78928",
+          "date": "2026-12-04",
+          "fiabilite": "primaire"
+        }
+      ]
+    },
+    {
+      "id": "2026-S49-03",
+      "rubrique": "ia",
+      "rubrique_secondaire": null,
+      "repere": "RoboBuilder",
+      "titre": "RoboBuilder teste la précision des robots qui assemblent des pièces",
+      "fait": "Les chercheurs mesurent la précision du placement des pièces sur des montages courts et longs, surtout en simulation.",
+      "portee": "Les modèles évalués peinent à atteindre une précision au millimètre. Des essais exploratoires sur un robot réel montrent aussi des écarts.",
+      "type": "recherche",
+      "maturite": "recherche",
+      "zone": "monde",
+      "horizon": "1-3-ans",
+      "acteurs": [
+        "Vineet Bhat et coauteurs"
+      ],
+      "chiffres_selon_entreprise": false,
+      "date_evenement": "2026-11-30",
+      "sources": [
+        {
+          "titre": "RoboBuilder: A Precision Assembly Benchmark for Robot Foundation Models",
+          "editeur": "Vineet Bhat et coauteurs (arXiv)",
+          "url": "https://arxiv.org/abs/2611.41336",
+          "date": "2026-11-30",
+          "fiabilite": "primaire"
+        }
+      ]
+    },
+    {
+      "id": "2026-S49-04",
+      "rubrique": "ia",
+      "rubrique_secondaire": null,
+      "repere": "Amazon FAR-1",
+      "titre": "Amazon présente FAR-1 pour analyser ce que voit un robot",
+      "fait": "Le modèle traite dans un même système les consignes, les images et les distances. Le rapport le teste sur des tâches de perception.",
+      "portee": "Le modèle peut repérer des objets dans une image. Amazon réserve les essais de navigation et de manipulation à des travaux ultérieurs.",
+      "type": "recherche",
+      "maturite": "recherche",
+      "zone": "etats-unis",
+      "horizon": "1-3-ans",
+      "acteurs": [
+        "Amazon Frontier AI & Robotics"
+      ],
+      "chiffres_selon_entreprise": false,
+      "date_evenement": "2026-12-04",
+      "sources": [
+        {
+          "titre": "FAR-1: a robotics-native omni model",
+          "editeur": "Amazon Frontier AI & Robotics",
+          "url": "https://far.amazon/blog/far-1-base/",
+          "date": "2026-12-04",
+          "fiabilite": "primaire"
+        },
+        {
+          "titre": "FAR-1: a robotics-native omni-model",
+          "editeur": "Amazon Frontier AI & Robotics (rapport technique)",
+          "url": "https://far.amazon/FAR_1_tech_report.pdf",
+          "date": "2026-12-04",
+          "fiabilite": "primaire"
+        }
+      ]
+    },
+    {
+      "id": "2026-S49-05",
+      "rubrique": "usages",
+      "rubrique_secondaire": "materiel",
+      "repere": "Cognex et RealSense",
+      "titre": "Cognex finalise le rachat de RealSense",
+      "fait": "Selon Cognex, le rachat est conclu le 1er décembre pour environ 500 millions de dollars, sous réserve d’ajustements.",
+      "portee": "Les caméras qui mesurent le relief chez RealSense rejoignent un groupe spécialisé dans le contrôle visuel des lignes de production.",
+      "type": "financement",
+      "maturite": "commercialise",
+      "zone": "etats-unis",
+      "horizon": "moins-1-an",
+      "acteurs": [
+        "Cognex",
+        "RealSense"
+      ],
+      "chiffres_selon_entreprise": true,
+      "date_evenement": "2026-12-01",
+      "sources": [
+        {
+          "titre": "Cognex Corporation, formulaire 8-K",
+          "editeur": "Cognex (via la SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/cgnx-20261201.htm",
+          "date": "2026-12-02",
+          "fiabilite": "primaire"
+        },
+        {
+          "titre": "Cognex Completes Acquisition of RealSense",
+          "editeur": "Cognex (via la SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/a12126-8kxexhibit991.htm",
+          "date": "2026-12-02",
+          "fiabilite": "primaire"
+        }
+      ]
+    },
+    {
+      "id": "2026-S49-06",
+      "rubrique": "usages",
+      "rubrique_secondaire": null,
+      "repere": "Carvolix TAVIPILOT",
+      "titre": "Carvolix annonce une levée pour ses projets de robotique médicale",
+      "fait": "Selon Carvolix, des investisseurs ont souscrit à hauteur de 20 millions d’euros. Le financement doit notamment soutenir la plateforme TAVIPILOT.",
+      "portee": "Le logiciel aide à guider la pose de valves cardiaques. Carvolix attend encore une autorisation américaine pour le robot.",
+      "type": "financement",
+      "maturite": "commercialise",
+      "zone": "france",
+      "horizon": "1-3-ans",
+      "acteurs": [
+        "Carvolix"
+      ],
+      "chiffres_selon_entreprise": true,
+      "date_evenement": "2026-12-03",
+      "sources": [
+        {
+          "titre": "Carvolix annonce le succès d’une levée de fonds de 20 M€ par voie de placement privé, soutenue par ses actionnaires stratégiques et de nouveaux investisseurs institutionnels",
+          "editeur": "Carvolix (via Boursorama)",
+          "url": "https://www.boursorama.com/bourse/actualites/carvolix-annonce-le-succes-d-une-levee-de-fonds-de-20-m-par-voie-de-placement-prive-soutenue-par-ses-actionnaires-strategiques-et-de-nouveaux-investisseurs-institutionnels-ef4576731a732b58c4595e07b47b86b9",
+          "date": "2026-12-03",
+          "fiabilite": "primaire"
+        }
+      ]
+    }
+  ],
+  "chiffre": {
+    "valeur": "Plus de 50 millions",
+    "libelle": "de cartons déchargés par les robots Stretch",
+    "contexte": "Le 2 décembre, Boston Dynamics annonce ce cumul chez ses clients. Le constructeur estime la cadence actuelle à environ 800 000 cartons par semaine, tous sites confondus.",
+    "sources": [
+      {
+        "titre": "Boston Dynamics Stretch Robots Have Autonomously Unloaded 50 Million Boxes",
+        "editeur": "Boston Dynamics",
+        "url": "https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes",
+        "date": "2026-12-02",
+        "fiabilite": "primaire"
+      }
+    ]
+  },
+  "cas_usage": {
+    "titre": "Chez Arvato, Stretch décharge les cartons arrivés en vrac",
+    "entreprise": "Arvato, campus logistique de Louisville, aux États-Unis.",
+    "tache_robotisee": "Un bras à ventouses saisit les cartons dans les conteneurs et les pose sur un convoyeur.",
+    "reste_manuel": "Un opérateur place le robot dans le camion avant le déchargement.",
+    "resultats_annonces": "Selon Arvato, deux robots étaient en service en octobre 2024. Le client figure toujours dans le bilan de Boston Dynamics du 2 décembre 2026.",
+    "a_retenir": "Le robot prend en charge le déchargement carton par carton, de l’intérieur du conteneur jusqu’au convoyeur.",
+    "sources": [
+      {
+        "titre": "Successful implementation of first Boston Dynamics robots",
+        "editeur": "Arvato",
+        "url": "https://arvato.com/about/insights/successful-implementation-of-first-boston-dynamics-robots",
+        "date": "2024-10-29",
+        "fiabilite": "primaire"
+      },
+      {
+        "titre": "Boston Dynamics Stretch Robots Have Autonomously Unloaded 50 Million Boxes",
+        "editeur": "Boston Dynamics",
+        "url": "https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes",
+        "date": "2026-12-02",
+        "fiabilite": "primaire"
+      }
+    ]
+  },
+  "agenda": [
+    {
+      "debut": "2026-12-08",
+      "fin": "2026-12-10",
+      "evenement": "OMRON Robotics Roadshow",
+      "lieu": "Annecy, France",
+      "pourquoi": "Démonstrations de robots pour la soudure, le transfert de produits et le transport de chariots.",
+      "url": "https://robotics.omron.com/omron-robotics-roadshow-annecy/"
+    },
+    {
+      "debut": "2026-12-09",
+      "fin": "2026-12-09",
+      "evenement": "RE:HOME",
+      "lieu": "Lille, France",
+      "pourquoi": "Présentation d’un projet européen sur la robotique pour la rééducation des enfants.",
+      "url": "https://openagenda.com/fr/economie-mel/events/34001879_rehome-la-robotique-au-service-de-la-reeducation-des-enfants"
+    },
+    {
+      "debut": "2026-12-16",
+      "fin": "2026-12-20",
+      "evenement": "Conférence internationale ROBIO",
+      "lieu": "Tengchong, Chine",
+      "pourquoi": "Travaux de recherche sur les robots inspirés du vivant et leurs méthodes de contrôle.",
+      "url": "https://www.robio2026.org/"
+    }
+  ],
+  "mot_de_la_semaine": {
+    "terme": "Caméra de profondeur",
+    "slug": "camera-de-profondeur",
+    "definition": "Une caméra de profondeur mesure à quelle distance se trouvent les points d’une scène. Elle aide un robot à repérer le relief d’un objet avant de s’en approcher ou de le saisir.",
+    "signal_lie": "2026-S49-01"
+  },
+  "errata": []
+}

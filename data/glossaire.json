@@ -12,6 +12,12 @@
     "semaine": "2026-S43"
   },
   {
+    "terme": "Caméra de profondeur",
+    "slug": "camera-de-profondeur",
+    "definition": "Une caméra de profondeur mesure à quelle distance se trouvent les points d’une scène. Elle aide un robot à repérer le relief d’un objet avant de s’en approcher ou de le saisir.",
+    "semaine": "2026-S49"
+  },
+  {
     "terme": "Capteur tactile",
     "slug": "capteur-tactile",
     "definition": "Un capteur qui mesure ce que touche la main d'un robot : la force avec laquelle un objet appuie, et parfois le sens dans lequel il glisse. Il aide à saisir sans écraser ni lâcher ; le doigt de Melexis en est un exemple.",
