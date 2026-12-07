@@ -663,7 +663,7 @@ def ouverture(ed, niveau_titre="h1"):
     ess = "".join(f"<li>{t(p)}</li>" for p in ed["essentiel"])
     return f"""<section class="ouverture wrap">
   <div class="ouverture-titre">
-    <p class="numero">Veille robotique, numéro {ed['numero']}</p>
+    <p class="numero">Veille robotique <span aria-hidden="true">•</span> {ed['semaine_iso'].split('-')[1]}</p>
     <{niveau_titre} class="titre-edition">Semaine {t(periode(ed['periode']['debut'], ed['periode']['fin']))}</{niveau_titre}>
     <p class="promesse">{t(TAGLINE)} Publié le {t(date_longue(ed['date_publication'], True))}, à lire en trois minutes.</p>
   </div>
