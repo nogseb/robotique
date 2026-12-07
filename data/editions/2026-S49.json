@@ -7,52 +7,18 @@
   },
   "date_publication": "2026-12-07",
   "essentiel": [
-    "Des chercheurs ont fabriqué des capteurs souples inspirés des toiles d’araignée pour mieux localiser le point de contact.",
-    "Selon Cognex, le rachat du fabricant de caméras RealSense a été finalisé pour environ 500 millions de dollars.",
+    "La Chine soumettra à licence, dès le 29 décembre, l'export de certains robots à pattes, de leurs articulations et de leurs logiciels.",
+    "La start-up parisienne Enchanted Tools, qui fabrique le robot Mirokaï, est en liquidation judiciaire et cherche un repreneur.",
     "Selon Boston Dynamics, ses robots Stretch ont déchargé plus de 50 millions de cartons chez ses clients."
   ],
   "signaux": [
-    {
-      "id": "2026-S49-01",
-      "rubrique": "materiel",
-      "rubrique_secondaire": null,
-      "repere": "OAK 4 Lite",
-      "titre": "Luxonis ouvre les précommandes d’une caméra qui calcule le relief",
-      "fait": "L’OAK 4 Lite estime les distances et peut repérer des objets directement dans la caméra, avant d’envoyer les résultats au robot.",
-      "portee": "Le robot reçoit des résultats déjà calculés. Les premières expéditions sont prévues fin décembre pour le modèle avec connexion réseau.",
-      "type": "produit",
-      "maturite": "commercialise",
-      "zone": "monde",
-      "horizon": "moins-1-an",
-      "acteurs": [
-        "Luxonis"
-      ],
-      "chiffres_selon_entreprise": false,
-      "date_evenement": "2026-12-03",
-      "sources": [
-        {
-          "titre": "Introducing: OAK 4 Lite and OAK 4 Lite ToF",
-          "editeur": "Luxonis",
-          "url": "https://discuss.luxonis.com/blog/7104-introducing-oak-4-lite-and-oak-4-lite-tof",
-          "date": "2026-12-03",
-          "fiabilite": "primaire"
-        },
-        {
-          "titre": "OAK 4 Lite",
-          "editeur": "Luxonis (fiche produit)",
-          "url": "https://shop.luxonis.com/products/oak-4-lite",
-          "date": "2026-12-03",
-          "fiabilite": "primaire"
-        }
-      ]
-    },
     {
       "id": "2026-S49-02",
       "rubrique": "materiel",
       "rubrique_secondaire": null,
       "repere": "Capteur en toile",
       "titre": "L’EPFL s’inspire des toiles d’araignée pour améliorer le toucher",
-      "fait": "En laboratoire, les capteurs souples en toile localisent mieux une pression que des capteurs en grille ou en cercles concentriques.",
+      "fait": "Imprimés en polymère conducteur, ces capteurs inspirés des toiles d'araignée repèrent la zone touchée dans plus de 92 % des cas, mieux qu'une grille.",
       "portee": "L’avantage persiste après la coupure de certaines mailles. Les chercheurs ont testé des prototypes pour un doigt et un bras robotisés.",
       "type": "recherche",
       "maturite": "recherche",
@@ -74,33 +40,40 @@
           "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78928",
           "date": "2026-12-04",
           "fiabilite": "primaire"
+        },
+        {
+          "titre": "Spider webs spun into smarter sensors",
+          "editeur": "Université de Bristol",
+          "url": "https://www.bristol.ac.uk/news/2026/december/spider-webs-spun-into-smarter-sensors.html",
+          "date": "2026-12-04",
+          "fiabilite": "primaire"
         }
       ]
     },
     {
-      "id": "2026-S49-03",
-      "rubrique": "ia",
+      "id": "2026-S49-07",
+      "rubrique": "materiel",
       "rubrique_secondaire": null,
-      "repere": "RoboBuilder",
-      "titre": "RoboBuilder teste la précision des robots qui assemblent des pièces",
-      "fait": "Les chercheurs mesurent la précision du placement des pièces sur des montages courts et longs, surtout en simulation.",
-      "portee": "Les modèles évalués peinent à atteindre une précision au millimètre. Des essais exploratoires sur un robot réel montrent aussi des écarts.",
-      "type": "recherche",
-      "maturite": "recherche",
-      "zone": "monde",
-      "horizon": "1-3-ans",
+      "repere": "Proception Pro-1",
+      "titre": "Proception livre Pro-1, un robot de recherche à deux bras pour 65 000 USD",
+      "fait": "Ses deux mains à tendons comptent 20 articulations chacune. Il apprend à partir de gestes humains enregistrés avec un gant à capteurs.",
+      "portee": "Selon Proception, les mains seules coûtent 50 000 USD. Le robot vise les laboratoires et les industriels qui testent la manipulation fine.",
+      "type": "produit",
+      "maturite": "commercialise",
+      "zone": "etats-unis",
+      "horizon": "moins-1-an",
       "acteurs": [
-        "Vineet Bhat et coauteurs"
+        "Proception"
       ],
-      "chiffres_selon_entreprise": false,
-      "date_evenement": "2026-11-30",
+      "chiffres_selon_entreprise": true,
+      "date_evenement": "2026-12-01",
       "sources": [
         {
-          "titre": "RoboBuilder: A Precision Assembly Benchmark for Robot Foundation Models",
-          "editeur": "Vineet Bhat et coauteurs (arXiv)",
-          "url": "https://arxiv.org/abs/2611.41336",
-          "date": "2026-11-30",
-          "fiabilite": "primaire"
+          "titre": "Proception takes hands-first approach with Pro-1 robot",
+          "editeur": "The Robot Report",
+          "url": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
+          "date": "2026-12-01",
+          "fiabilite": "presse"
         }
       ]
     },
@@ -111,15 +84,15 @@
       "repere": "Amazon FAR-1",
       "titre": "Amazon présente FAR-1 pour analyser ce que voit un robot",
       "fait": "Le modèle traite dans un même système les consignes, les images et les distances. Le rapport le teste sur des tâches de perception.",
-      "portee": "Le modèle peut repérer des objets dans une image. Amazon réserve les essais de navigation et de manipulation à des travaux ultérieurs.",
-      "type": "recherche",
-      "maturite": "recherche",
+      "portee": "Selon Amazon, il équipe déjà environ 500 robots en production, dix fois plus en 2027. Ni les tâches ni les sites ne sont précisés.",
+      "type": "produit",
+      "maturite": "pilote",
       "zone": "etats-unis",
-      "horizon": "1-3-ans",
+      "horizon": "moins-1-an",
       "acteurs": [
         "Amazon Frontier AI & Robotics"
       ],
-      "chiffres_selon_entreprise": false,
+      "chiffres_selon_entreprise": true,
       "date_evenement": "2026-12-04",
       "sources": [
         {
@@ -135,6 +108,102 @@
           "url": "https://far.amazon/FAR_1_tech_report.pdf",
           "date": "2026-12-04",
           "fiabilite": "primaire"
+        }
+      ]
+    },
+    {
+      "id": "2026-S49-08",
+      "rubrique": "ia",
+      "rubrique_secondaire": null,
+      "repere": "Embo Cortex",
+      "titre": "Embo présente Cortex, un modèle d'IA qui pilote un humanoïde depuis le cloud",
+      "fait": "Entraîné sur des vidéos du web puis sur les robots d'Embo, ce modèle de 35 milliards de paramètres enchaîne plus de 40 gestes ménagers, selon Embo.",
+      "portee": "Les démonstrations viennent d'Embo, sans essai indépendant. Le modèle tourne sur des serveurs distants, pas dans le robot.",
+      "type": "produit",
+      "maturite": "demo",
+      "zone": "etats-unis",
+      "horizon": "1-3-ans",
+      "acteurs": [
+        "Embo"
+      ],
+      "chiffres_selon_entreprise": true,
+      "date_evenement": "2026-11-30",
+      "sources": [
+        {
+          "titre": "New humanoid brain with 35 billion parameters tackles 40+ chores without human help",
+          "editeur": "Interesting Engineering",
+          "url": "https://interestingengineering.com/ai-robotics/new-humanoid-brain-with-35-billion-parameters",
+          "date": "2026-11-30",
+          "fiabilite": "presse"
+        }
+      ]
+    },
+    {
+      "id": "2026-S49-09",
+      "rubrique": "usages",
+      "rubrique_secondaire": "materiel",
+      "repere": "Chine, robots à pattes",
+      "titre": "La Chine soumet à licence l'export de certains robots à pattes",
+      "fait": "Dès le 29 décembre, exporter un robot à pattes lourd, rapide ou à longue portée, ses articulations puissantes ou ses logiciels exigera une licence.",
+      "portee": "Ce n'est pas une interdiction. Les robots à deux jambes échappent aux seuils matériels, pas aux logiciels ni aux technologies.",
+      "type": "reglementation",
+      "maturite": "commercialise",
+      "zone": "chine",
+      "horizon": "moins-1-an",
+      "acteurs": [
+        "Ministère chinois du Commerce",
+        "Administration générale des douanes"
+      ],
+      "chiffres_selon_entreprise": false,
+      "date_evenement": "2026-11-30",
+      "sources": [
+        {
+          "titre": "商务部 海关总署公布对部分腿式机器人相关物项实施出口管制的决定",
+          "editeur": "Xinhua (texte du ministère du Commerce)",
+          "url": "https://xinhuanet.com/fortune/20261130/f60cc97f4bca4de198c1aa3b063125aa/c.html",
+          "date": "2026-11-30",
+          "fiabilite": "primaire"
+        },
+        {
+          "titre": "China introduces export controls on certain robots and related technology",
+          "editeur": "TechNode",
+          "url": "https://technode.com/2026/12/01/china-introduces-export-controls-on-certain-robots-and-related-technology/",
+          "date": "2026-12-01",
+          "fiabilite": "presse"
+        }
+      ]
+    },
+    {
+      "id": "2026-S49-10",
+      "rubrique": "usages",
+      "rubrique_secondaire": null,
+      "repere": "Enchanted Tools",
+      "titre": "Le parisien Enchanted Tools, créateur du robot Mirokaï, en liquidation",
+      "fait": "Faute d'avoir bouclé une levée de fonds, la start-up de Jérôme Monceaux, cocréateur de Nao et Pepper, cherche un repreneur d'ici le 11 décembre.",
+      "portee": "L'activité continue jusqu'à mi-décembre. Mirokaï, robot d'accueil monté sur une boule, était en essai en Europe, aux États-Unis et au Japon.",
+      "type": "financement",
+      "maturite": "pilote",
+      "zone": "france",
+      "horizon": "moins-1-an",
+      "acteurs": [
+        "Enchanted Tools"
+      ],
+      "chiffres_selon_entreprise": false,
+      "date_evenement": "2026-12-02",
+      "sources": [
+        {
+          "titre": "Enchanted Tools enters liquidation, seeks buyer",
+          "editeur": "The Robot Report",
+          "url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
+          "date": "2026-12-02",
+          "fiabilite": "presse"
+        },
+        {
+          "titre": "Robotique : la startup Enchanted Tools placée en liquidation judiciaire",
+          "editeur": "Maddyness",
+          "url": "https://www.maddyness.com/2026/12/03/robotique-la-startup-enchanted-tools-placee-en-liquidation-judiciaire/",
+          "date": "2026-12-03",
+          "fiabilite": "presse"
         }
       ]
     },
@@ -169,33 +238,6 @@
           "editeur": "Cognex (via la SEC)",
           "url": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/a12126-8kxexhibit991.htm",
           "date": "2026-12-02",
-          "fiabilite": "primaire"
-        }
-      ]
-    },
-    {
-      "id": "2026-S49-06",
-      "rubrique": "usages",
-      "rubrique_secondaire": null,
-      "repere": "Carvolix TAVIPILOT",
-      "titre": "Carvolix annonce une levée pour ses projets de robotique médicale",
-      "fait": "Selon Carvolix, des investisseurs ont souscrit à hauteur de 20 millions d’euros. Le financement doit notamment soutenir la plateforme TAVIPILOT.",
-      "portee": "Le logiciel aide à guider la pose de valves cardiaques. Carvolix attend encore une autorisation américaine pour le robot.",
-      "type": "financement",
-      "maturite": "commercialise",
-      "zone": "france",
-      "horizon": "1-3-ans",
-      "acteurs": [
-        "Carvolix"
-      ],
-      "chiffres_selon_entreprise": true,
-      "date_evenement": "2026-12-03",
-      "sources": [
-        {
-          "titre": "Carvolix annonce le succès d’une levée de fonds de 20 M€ par voie de placement privé, soutenue par ses actionnaires stratégiques et de nouveaux investisseurs institutionnels",
-          "editeur": "Carvolix (via Boursorama)",
-          "url": "https://www.boursorama.com/bourse/actualites/carvolix-annonce-le-succes-d-une-levee-de-fonds-de-20-m-par-voie-de-placement-prive-soutenue-par-ses-actionnaires-strategiques-et-de-nouveaux-investisseurs-institutionnels-ef4576731a732b58c4595e07b47b86b9",
-          "date": "2026-12-03",
           "fiabilite": "primaire"
         }
       ]
@@ -268,8 +310,18 @@
   "mot_de_la_semaine": {
     "terme": "Caméra de profondeur",
     "slug": "camera-de-profondeur",
-    "definition": "Une caméra de profondeur mesure à quelle distance se trouvent les points d’une scène. Elle aide un robot à repérer le relief d’un objet avant de s’en approcher ou de le saisir.",
-    "signal_lie": "2026-S49-01"
+    "definition": "Une caméra de profondeur mesure à quelle distance se trouvent les points d’une scène. Elle aide un robot à repérer le relief d’un objet avant de le saisir ; RealSense, que vient de racheter Cognex, en fabrique.",
+    "signal_lie": "2026-S49-05"
   },
-  "errata": []
+  "errata": [
+    {
+      "date": "2026-12-07",
+      "correction": "Édition consolidée le jour de sa publication avec une seconde veille. Ajoutés : le contrôle chinois des exportations de robots à pattes, la liquidation d'Enchanted Tools, le robot Pro-1 de Proception et le modèle Cortex d'Embo. Retirés : la caméra OAK 4 Lite de Luxonis, l'étude RoboBuilder et la levée de Carvolix. Le mot de la semaine est désormais relié au rachat de RealSense par Cognex."
+    },
+    {
+      "date": "2026-12-07",
+      "signal_id": "2026-S49-04",
+      "correction": "Amazon indique que FAR-1 équipe déjà environ 500 robots en production, avec un déploiement dix fois plus large prévu en 2027 : sa maturité passe de « recherche » à « pilote »."
+    }
+  ]
 }
